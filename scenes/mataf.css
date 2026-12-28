@@ -1,0 +1,24 @@
+/* المطاف: the Haram by day in the season of the Hajj. The words keep to a right-hand column over a soft blue-grey
+   scrim (the sky behind them is bright); the House, the court and the people take the left and centre. On phones the
+   words sit on top over a scrim and the court keeps the lower half. */
+.mataf .stage { background: #8fb0cf; }
+.mataf .mt-t { top: 8vh; max-width: min(100%, 31rem); }
+.mataf .mt-t::before {
+  content: ""; position: absolute; z-index: -1; inset: -26vh -6vw -20vh -12vw; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(22, 26, 46, .5), rgba(22, 26, 46, .24) 60%, rgba(22, 26, 46, 0));
+}
+.mataf .kick { color: var(--gold-hi); text-shadow: 0 1px 3px rgba(8, 10, 22, .9); }
+.mataf .cap { font-size: clamp(1.08rem, .9vw + .68rem, 1.42rem); text-shadow: 0 1px 2px rgba(10, 10, 20, .9), 0 2px 18px rgba(10, 12, 30, .8), 0 0 40px rgba(10, 12, 30, .5); }
+.mataf .qt { text-shadow: 0 1px 3px rgba(10, 10, 20, .9), 0 2px 22px rgba(10, 12, 30, .8), 0 0 44px rgba(10, 12, 30, .5); }
+.mataf .mt-who { margin-top: .4em; font-size: clamp(1.5rem, 1.9vw + .7rem, 2.5rem); }
+.mataf .mt-bayt { color: var(--gold-hi); font-size: clamp(1.45rem, 1.7vw + .7rem, 2.4rem); line-height: 1.9; max-width: none; }
+.mataf .src { background: rgba(16, 14, 24, .45); text-shadow: 0 1px 3px rgba(0, 0, 0, .9); }
+@media (max-width: 640px) {
+  .mataf .mt-t { top: 4vh; left: 0; right: 0; max-width: 100%; }
+  .mataf .mt-t::before { inset: -6vh 0 -9vh; background: linear-gradient(to bottom, rgba(20, 22, 38, .86) 58%, rgba(20, 22, 38, 0)); }
+  .mataf .cap { font-size: .98rem; line-height: 1.85; }
+  .mataf .mt-who { font-size: 1.4rem; }
+  .mataf .mt-bayt { font-size: 1.32rem; line-height: 1.85; }
+}
+@media (min-width: 641px) { :root:not(.fx-on) .mataf .ov { margin: 0 max(4vw, var(--gut-r)) 0 auto; } }
+html:not(.fx-on) .mataf .mt-t::before { display: none; }

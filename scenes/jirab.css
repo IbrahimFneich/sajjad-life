@@ -1,0 +1,18 @@
+/* الجراب: a lane of Medina on a moonless night, then the dawn after his death. The words keep to a right-hand column
+   over a soft scrim; the lane and its doors take the left and centre. On phones the words sit on top over a scrim and
+   the lane keeps the lower half. */
+.jirab .stage { background: #07070b; }
+.jirab .jb-t { top: 8vh; max-width: min(100%, 31rem); }
+.jirab .jb-t::before {
+  content: ""; position: absolute; z-index: -1; inset: -30vh -6vw -24vh -12vw; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(7, 7, 11, .7), rgba(7, 7, 11, .36) 60%, rgba(7, 7, 11, 0));
+}
+.jirab .kick { color: var(--lamp); }
+.jirab .cap { font-size: clamp(1.1rem, .9vw + .7rem, 1.45rem); text-shadow: 0 1px 3px rgba(3, 3, 6, .95), 0 2px 22px rgba(3, 3, 6, .9); }
+@media (max-width: 640px) {
+  .jirab .jb-t { top: 4vh; left: 0; right: 0; max-width: 100%; }
+  .jirab .jb-t::before { inset: -6vh 0 -9vh; background: linear-gradient(to bottom, rgba(7, 7, 11, .88) 60%, rgba(7, 7, 11, 0)); }
+  .jirab .cap { font-size: 1rem; line-height: 1.85; }
+}
+html:not(.fx-on) .jirab .jb-t::before { display: none; }
+@media (min-width: 641px) { :root:not(.fx-on) .jirab .ov { margin: 0 max(4vw, var(--gut-r)) 0 auto; } }

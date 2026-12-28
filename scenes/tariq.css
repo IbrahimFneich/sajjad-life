@@ -1,0 +1,19 @@
+/* الطريق: the words keep to a right-hand column; the map takes the left. On phones the words sit on top over a scrim
+   and the map keeps the lower half. */
+.tariq .stage { background: #08080b; }
+.tariq .tq-t { top: 8vh; max-width: min(100%, 31rem); }
+.tariq .tq-t::before {
+  content: ""; position: absolute; z-index: -1; inset: -30vh -6vw -24vh -12vw; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(8, 8, 11, .7), rgba(8, 8, 11, .34) 60%, rgba(8, 8, 11, 0));
+}
+.tariq .cap { text-shadow: 0 1px 3px rgba(0, 0, 0, .9), 0 2px 22px rgba(0, 0, 0, .85); }
+.tariq .ayah { font-size: clamp(1.2rem, 1.3vw + .6rem, 1.75rem); line-height: 2.05; text-shadow: 0 2px 26px rgba(10, 6, 2, .95); }
+.tariq .tq-g { margin-top: 1.2rem; font-size: 1rem; }
+@media (max-width: 640px) {
+  .tariq .tq-t { top: 4vh; left: 0; right: 0; max-width: 100%; }
+  .tariq .tq-t::before { inset: -6vh 0 -8vh; background: linear-gradient(to bottom, rgba(8, 8, 11, .88) 60%, rgba(8, 8, 11, 0)); }
+  .tariq .cap { font-size: .95rem; line-height: 1.8; }
+  .tariq .ayah { font-size: 1.1rem; line-height: 1.9; }
+  .tariq .tq-g { display: none; }
+}
+html:not(.fx-on) .tariq .tq-t::before { display: none; }

@@ -1,0 +1,21 @@
+/* الغلّ: the road to Damascus, cold, at night, ending at the walls at dawn. The words keep to a right-hand column over a
+   soft scrim; the caravan and him in the foreground take the left and centre. On phones the words sit on top over a
+   scrim and the road keeps the lower half. */
+.ghull .stage { background: #06080e; }
+.ghull .gh-t { top: 8vh; max-width: min(100%, 31rem); }
+.ghull .gh-t::before {
+  content: ""; position: absolute; z-index: -1; inset: -30vh -6vw -24vh -12vw; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(6, 8, 14, .72), rgba(6, 8, 14, .38) 60%, rgba(6, 8, 14, 0));
+}
+.ghull .kick { color: var(--green-hi); }
+.ghull .cap { font-size: clamp(1.08rem, .9vw + .68rem, 1.42rem); text-shadow: 0 1px 3px rgba(3, 4, 8, .95), 0 2px 22px rgba(3, 4, 8, .9); }
+.ghull .qt { font-size: clamp(1.3rem, 1.5vw + .6rem, 2.1rem); max-width: 22ch; text-shadow: 0 1px 3px rgba(3, 4, 8, .95), 0 2px 24px rgba(3, 4, 8, .9); }
+.ghull .cap + .qt { margin-top: .45em; }
+@media (max-width: 640px) {
+  .ghull .gh-t { top: 4vh; left: 0; right: 0; max-width: 100%; }
+  .ghull .gh-t::before { inset: -6vh 0 -9vh; background: linear-gradient(to bottom, rgba(6, 8, 14, .9) 62%, rgba(6, 8, 14, 0)); }
+  .ghull .cap { font-size: .98rem; line-height: 1.8; }
+  .ghull .qt { font-size: 1.22rem; line-height: 1.6; max-width: none; }
+}
+html:not(.fx-on) .ghull .gh-t::before { display: none; }
+@media (min-width: 641px) { :root:not(.fx-on) .ghull .ov { margin: 0 max(4vw, var(--gut-r)) 0 auto; } }

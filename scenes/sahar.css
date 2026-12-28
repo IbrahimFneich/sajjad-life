@@ -1,0 +1,26 @@
+/* الغلاف: السَّحَر over Medina. The title keeps to the right (RTL) over a scrim; the town, al-Baqi', his roof and the
+   first light in the east take the left. On scroll the camera comes down toward his roof and the two quotes replace
+   the title. On phones the words sit on top over a scrim and the roof keeps the lower half. */
+.sahar .stage { background: #06060a; }
+.sahar .stage::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(to left, rgba(6, 6, 10, .84) 0%, rgba(6, 6, 10, .46) 34%, rgba(6, 6, 10, 0) 58%); }
+.sahar .cover-meta, .sahar .sa-title, .sahar .ov, .sahar .cover-hint { z-index: 2; }
+.sahar .cover-meta { color: var(--green-hi); }
+.sa-title { position: absolute; top: 0; bottom: 0; right: max(6vw, var(--gut-r)); margin: auto 0; height: fit-content; max-width: min(calc(100% - 32px), 36rem); }
+.sa-k { margin: 0; font: 500 .85rem var(--f-ui); color: var(--green-hi); letter-spacing: .02em; }
+.sa-name { margin: .2rem 0 0; font: 700 clamp(3rem, 6.2vw + .4rem, 6.4rem) / 1.3 var(--f-naskh); color: var(--pearl); text-shadow: 0 2px 34px rgba(0, 0, 0, .7); text-wrap: balance; }
+.sa-saw { margin: .1rem 0 0; font: 400 clamp(1.1rem, 1.2vw + .7rem, 1.7rem) var(--f-ruqaa); color: var(--gold-hi); }
+.sa-laqab { margin: .5rem 0 0; font: 500 clamp(1.3rem, 1.6vw + .7rem, 2.2rem) var(--f-kufi); color: var(--green-hi); }
+.sa-sub { margin: 1.1rem 0 0; font-size: 1.05em; line-height: 1.9; color: var(--fg); max-width: 30rem; text-wrap: pretty; text-shadow: 0 1px 12px rgba(0, 0, 0, .6); }
+.sahar .sa-q { top: 14vh; max-width: min(calc(100% - 32px), 32rem); }
+.sahar .kick { color: var(--green-hi); }
+.sahar .sa-q .qt { font-size: clamp(1.4rem, 1.7vw + .6rem, 2.3rem); max-width: 24ch; text-shadow: 0 2px 26px rgba(2, 2, 6, .95); }
+.sahar .sa-q2 .cap { font-size: clamp(1.15rem, 1vw + .7rem, 1.6rem); line-height: 1.95; max-width: 30ch; text-shadow: 0 1px 3px rgba(2, 2, 6, .9), 0 2px 22px rgba(2, 2, 6, .9); }
+@media (max-width: 640px) {
+  .sahar .stage::after { background: linear-gradient(to bottom, rgba(6, 6, 10, .9) 0%, rgba(6, 6, 10, .64) 42%, rgba(6, 6, 10, 0) 60%); }
+  .sa-title { top: 13vh; bottom: auto; margin: 0; right: var(--gut-r); left: var(--gut); max-width: none; }
+  .sahar .sa-q { top: 9vh; left: var(--gut); right: var(--gut-r); }
+  .sahar .sa-q .qt { font-size: 1.3rem; }
+  .sahar .sa-q2 .cap { font-size: 1.04rem; line-height: 1.85; }
+}
+:root:not(.fx-on) .sa-title { position: relative; inset: auto; margin: 0 var(--gut-r) 0 var(--gut); }
+@media (min-width: 641px) { :root:not(.fx-on) .sahar .sa-q { margin: 0 max(4vw, var(--gut-r)) 0 auto; max-width: min(92vw, 34rem); } }

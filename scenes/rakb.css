@@ -1,0 +1,15 @@
+/* الركب: the same atlas as tariq. The words keep to a right-hand column, the map and its two insets take the left; on
+   phones the words sit on top over a scrim and the map keeps the lower half. */
+.rakb .stage { background: #08080b; }
+.rakb .rk-t { top: 8vh; max-width: min(100%, 31rem); }
+.rakb .rk-t::before {
+  content: ""; position: absolute; z-index: -1; inset: -30vh -6vw -24vh -12vw; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(8, 8, 11, .7), rgba(8, 8, 11, .34) 60%, rgba(8, 8, 11, 0));
+}
+.rakb .cap { text-shadow: 0 1px 3px rgba(0, 0, 0, .9), 0 2px 22px rgba(0, 0, 0, .85); }
+@media (max-width: 640px) {
+  .rakb .rk-t { top: 4vh; left: 0; right: 0; max-width: 100%; }
+  .rakb .rk-t::before { inset: -6vh 0 -8vh; background: linear-gradient(to bottom, rgba(8, 8, 11, .88) 60%, rgba(8, 8, 11, 0)); }
+  .rakb .cap { font-size: .95rem; line-height: 1.8; }
+}
+html:not(.fx-on) .rakb .rk-t::before { display: none; }
