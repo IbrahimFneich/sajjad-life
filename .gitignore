@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+dev/tts-cache/
+dev/shots/
+dev/pages/
+dev/quran/ch/
+dev/quran/ea/
+dev/quran/tmp/
+dev/*-brief.md
+dev/irshad-*.txt
+dev/ref-*.txt
