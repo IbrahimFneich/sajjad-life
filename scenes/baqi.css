@@ -1,0 +1,20 @@
+/* البقيع: the camel at his grave at first light, and a memory of the road to Mecca. The words keep to a right-hand
+   column over a soft scrim; the graves, the camel and the road take the left and centre. On phones the words sit on top
+   over a scrim and the picture keeps the lower half. */
+.baqi .stage { background: #0a0910; }
+.baqi .bq-t { top: 8vh; max-width: min(100%, 31rem); }
+.baqi .bq-t::before {
+  content: ""; position: absolute; z-index: -1; inset: -30vh -6vw -24vh -12vw; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(10, 9, 16, .72), rgba(10, 9, 16, .38) 60%, rgba(10, 9, 16, 0));
+}
+.baqi .bq-m::before { background: radial-gradient(closest-side, rgba(50, 30, 16, .66), rgba(50, 30, 16, .32) 60%, rgba(50, 30, 16, 0)); } /* the memory: a warm scrim over the daylight */
+.baqi .kick { color: var(--lamp); }
+.baqi .cap { font-size: clamp(1.1rem, .9vw + .7rem, 1.45rem); text-shadow: 0 1px 3px rgba(4, 3, 8, .95), 0 2px 22px rgba(4, 3, 8, .9); }
+@media (max-width: 640px) {
+  .baqi .bq-t { top: 4vh; left: 0; right: 0; max-width: 100%; }
+  .baqi .bq-t::before { inset: -6vh 0 -9vh; background: linear-gradient(to bottom, rgba(10, 9, 16, .88) 60%, rgba(10, 9, 16, 0)); }
+  .baqi .bq-m::before { background: linear-gradient(to bottom, rgba(50, 30, 16, .86) 60%, rgba(50, 30, 16, 0)); }
+  .baqi .cap { font-size: 1rem; line-height: 1.85; }
+}
+html:not(.fx-on) .baqi .bq-t::before { display: none; }
+@media (min-width: 641px) { :root:not(.fx-on) .baqi .ov { margin: 0 max(4vw, var(--gut-r)) 0 auto; } }

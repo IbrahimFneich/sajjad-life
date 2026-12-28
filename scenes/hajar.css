@@ -1,0 +1,22 @@
+/* الحجر: night at the Ka'ba. The words keep to a right-hand column over a soft scrim; the House, the Stone and the two
+   take the left and centre. On phones the words sit on top over a scrim and the House keeps the lower half. */
+.hajar .stage { background: #07070c; }
+.hajar .hj-t { top: 8vh; max-width: min(100%, 31rem); }
+.hajar .hj-t::before {
+  content: ""; position: absolute; z-index: -1; inset: -30vh -6vw -24vh -12vw; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(7, 7, 12, .72), rgba(7, 7, 12, .38) 60%, rgba(7, 7, 12, 0));
+}
+.hajar .kick { color: var(--green-hi); }
+.hajar .cap { font-size: clamp(1.08rem, .9vw + .68rem, 1.42rem); text-shadow: 0 1px 3px rgba(3, 3, 8, .95), 0 2px 22px rgba(3, 3, 8, .9); }
+.hajar .cap + .cap { margin-top: .5em; }
+.hajar .qt { font-size: clamp(1.3rem, 1.5vw + .6rem, 2.1rem); max-width: 22ch; text-shadow: 0 1px 3px rgba(3, 3, 8, .95), 0 2px 24px rgba(3, 3, 8, .9); }
+.hajar .hj-say { margin-top: .7em; font-size: clamp(1rem, .7vw + .7rem, 1.25rem); color: var(--fg-dim); }
+@media (max-width: 640px) {
+  .hajar .hj-t { top: 4vh; left: 0; right: 0; max-width: 100%; }
+  .hajar .hj-t::before { inset: -6vh 0 -9vh; background: linear-gradient(to bottom, rgba(7, 7, 12, .9) 62%, rgba(7, 7, 12, 0)); }
+  .hajar .cap { font-size: .98rem; line-height: 1.8; }
+  .hajar .qt { font-size: 1.22rem; line-height: 1.6; max-width: none; }
+  .hajar .hj-say { font-size: .95rem; }
+}
+html:not(.fx-on) .hajar .hj-t::before { display: none; }
+@media (min-width: 641px) { :root:not(.fx-on) .hajar .ov { margin: 0 max(4vw, var(--gut-r)) 0 auto; } }

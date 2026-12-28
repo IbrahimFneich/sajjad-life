@@ -1,0 +1,20 @@
+/* الفراش: inside his tent on the night of the tenth, looking out through the lifted door at his father's tent. The words
+   keep to a right-hand column over a soft scrim; the door, the lamp and the bed take the left and centre. On phones the
+   words sit on top over a scrim and the tent keeps the lower half. */
+.firash .stage { background: #07060a; }
+.firash .fr-t { top: 9vh; max-width: min(100%, 31rem); }
+.firash .fr-t::before {
+  content: ""; position: absolute; z-index: -1; inset: -30vh -6vw -24vh -12vw; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(7, 6, 10, .72), rgba(7, 6, 10, .38) 60%, rgba(7, 6, 10, 0));
+}
+.firash .kick { color: var(--lamp); }
+.firash .cap { font-size: clamp(1.1rem, .9vw + .7rem, 1.45rem); text-shadow: 0 1px 3px rgba(3, 3, 6, .95), 0 2px 22px rgba(3, 3, 6, .9); }
+.firash .qt { font-size: clamp(1.3rem, 1.5vw + .6rem, 2.1rem); max-width: 22ch; text-shadow: 0 1px 3px rgba(3, 3, 6, .95), 0 2px 24px rgba(3, 3, 6, .9); }
+@media (max-width: 640px) {
+  .firash .fr-t { top: 4vh; left: 0; right: 0; max-width: 100%; }
+  .firash .fr-t::before { inset: -6vh 0 -9vh; background: linear-gradient(to bottom, rgba(7, 6, 10, .9) 62%, rgba(7, 6, 10, 0)); }
+  .firash .cap { font-size: 1rem; line-height: 1.85; }
+  .firash .qt { font-size: 1.22rem; line-height: 1.6; max-width: none; }
+}
+html:not(.fx-on) .firash .fr-t::before { display: none; }
+@media (min-width: 641px) { :root:not(.fx-on) .firash .ov { margin: 0 max(4vw, var(--gut-r)) 0 auto; } }
